@@ -1,0 +1,53 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  padding: 28px 0 20px;
+}
+
+.header__inner {
+  width: 100%;
+  max-width: var(--max-content);
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wordmark {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.wordmark__bold {
+  color: var(--ink);
+  font-weight: 400;
+  -webkit-text-stroke: 0.3px currentColor;
+  text-stroke: 0.3px currentColor;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+}
+
+.nav a {
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  transition: color 150ms ease;
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+@media (max-width: 600px) {
+  .nav {
+    gap: 16px;
+  }
+}

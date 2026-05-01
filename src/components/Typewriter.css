@@ -1,0 +1,42 @@
+.typewriter {
+  font-weight: 400;
+  color: var(--ink);
+  white-space: nowrap;
+  display: inline-block;
+  vertical-align: baseline;
+  position: relative;
+  -webkit-text-stroke: 0.4px currentColor;
+  text-stroke: 0.4px currentColor;
+}
+
+.typewriter__sizer {
+  visibility: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.typewriter__live {
+  position: absolute;
+  inset: 0;
+  white-space: nowrap;
+}
+
+.typewriter__caret {
+  display: inline-block;
+  margin-left: 2px;
+  font-weight: 400;
+  color: var(--ink);
+  -webkit-text-stroke: 0;
+  animation: tw-blink 1s step-end infinite;
+}
+
+@keyframes tw-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.01%,
+  100% {
+    opacity: 0;
+  }
+}

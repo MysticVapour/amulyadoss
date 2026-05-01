@@ -1,0 +1,33 @@
+.portfolio {
+  padding: 40px 0 100px;
+}
+
+.portfolio__inner {
+  width: 100%;
+}
+
+.portfolio__rule {
+  height: 1px;
+  background: var(--rule);
+  margin-bottom: 48px;
+}
+
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 760px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
