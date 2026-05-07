@@ -5,8 +5,8 @@
   display: inline-block;
   vertical-align: baseline;
   position: relative;
-  -webkit-text-stroke: 0.4px currentColor;
-  text-stroke: 0.4px currentColor;
+  -webkit-text-stroke: 0.9px currentColor;
+  text-stroke: 0.9px currentColor;
 }
 
 .typewriter__sizer {

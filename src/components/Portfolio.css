@@ -14,14 +14,17 @@
 
 .portfolio__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
+  max-width: 760px;
+  margin: 0 auto;
 }
 
 @media (max-width: 760px) {
   .portfolio__grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 32px 24px;
+    max-width: 520px;
   }
 }
 
@@ -29,5 +32,6 @@
   .portfolio__grid {
     grid-template-columns: 1fr;
     gap: 40px;
+    max-width: 320px;
   }
 }

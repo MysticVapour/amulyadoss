@@ -10,9 +10,9 @@
 }
 
 .hero__bio {
-  max-width: 720px;
-  font-size: clamp(18px, 2.1vw, 24px);
-  line-height: 1.55;
+  max-width: 980px;
+  font-size: clamp(28px, 3.6vw, 36px);
+  line-height: 1.4;
   letter-spacing: 0;
   font-weight: 400;
   color: var(--ink);
@@ -20,7 +20,7 @@
 }
 
 .hero__bio strong {
-  font-weight: 400;
+  font-weight: 500;
   -webkit-text-stroke: 0.4px currentColor;
   text-stroke: 0.4px currentColor;
 }
