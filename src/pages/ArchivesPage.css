@@ -16,7 +16,7 @@
 }
 
 .archives__title {
-  font-family: 'Albert Sans', system-ui, sans-serif;
+  font-family: 'Questrial', system-ui, sans-serif;
   font-size: clamp(40px, 4.5vw, 56px);
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -50,6 +50,7 @@
   overflow: hidden;
   border-radius: 2px;
   background: #f3f3f3;
+  position: relative;
   transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -66,6 +67,38 @@
 
 .archives__cell:hover img {
   transform: scale(1.03);
+}
+
+.archives__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 20, 20, 0.45);
+  opacity: 0;
+  transition: opacity 320ms ease;
+  pointer-events: none;
+  padding: 16px;
+  text-align: center;
+}
+
+.archives__cell:hover .archives__overlay {
+  opacity: 1;
+}
+
+.archives__label {
+  font-family: 'Albert Sans', system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  transform: translateY(6px);
+  transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.archives__cell:hover .archives__label {
+  transform: translateY(0);
 }
 
 @media (max-width: 900px) {
