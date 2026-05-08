@@ -25,6 +25,30 @@ export const PROJECTS = [
     hoverColor: '#EFEFEF',
     image: '/projects/slow-return.png',
   },
+  {
+    slug: 'in-between',
+    number: '04',
+    title: 'In Between',
+    bio: 'In Between transforms fragmented forms into a shared interactive experience',
+    hoverColor: '#C9A57B',
+    image: '/projects/InBetween.jpg',
+  },
+  {
+    slug: 'faded-roots',
+    number: '05',
+    title: 'Faded Roots',
+    bio: "Faded Roots explores humanity's fading connection to nature through interactive light",
+    hoverColor: '#F7C8A0',
+    image: '/projects/FadedRoots.png',
+  },
+  {
+    slug: 'just-before',
+    number: '06',
+    title: 'Just Before',
+    bio: 'A study in anticipation, this chair captures the quiet moment between movement and rest',
+    hoverColor: '#D9C2A6',
+    image: '/projects/JustBeforeChair.JPG',
+  },
 ]
 
 export function getProjectBySlug(slug) {

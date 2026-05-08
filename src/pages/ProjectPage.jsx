@@ -3,10 +3,20 @@ import { getProjectBySlug, PROJECTS } from '../data/projects.js'
 import Header from '../components/Header.jsx'
 import Footer from '../components/Footer.jsx'
 import HydroCueDetail from './projects/HydroCueDetail.jsx'
+import BedtimeBettyDetail from './projects/BedtimeBettyDetail.jsx'
+import SlowReturnDetail from './projects/SlowReturnDetail.jsx'
+import InBetweenDetail from './projects/InBetweenDetail.jsx'
+import FadedRootsDetail from './projects/FadedRootsDetail.jsx'
+import JustBeforeDetail from './projects/JustBeforeDetail.jsx'
 import './ProjectPage.css'
 
 const DETAILS = {
   hydrocue: HydroCueDetail,
+  'bedtime-betty': BedtimeBettyDetail,
+  'slow-return': SlowReturnDetail,
+  'in-between': InBetweenDetail,
+  'faded-roots': FadedRootsDetail,
+  'just-before': JustBeforeDetail,
 }
 
 function FallbackDetail({ project }) {

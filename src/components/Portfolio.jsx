@@ -8,7 +8,7 @@ export default function Portfolio() {
       <div className="portfolio__inner container">
         <div className="portfolio__rule" />
         <div className="portfolio__grid">
-          {PROJECTS.map((p) => (
+          {PROJECTS.slice(0, 3).map((p) => (
             <ProjectTile key={p.slug} {...p} />
           ))}
         </div>

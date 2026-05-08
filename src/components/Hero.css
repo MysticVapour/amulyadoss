@@ -1,8 +1,8 @@
 .hero {
-  min-height: calc(100vh - 88px);
+  min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 80px 0 120px;
+  padding: 80px 0 80px;
 }
 
 .hero__inner {
@@ -10,9 +10,9 @@
 }
 
 .hero__bio {
-  max-width: 980px;
-  font-size: clamp(28px, 3.6vw, 36px);
-  line-height: 1.4;
+  max-width: 880px;
+  font-size: clamp(20px, 2.4vw, 28px);
+  line-height: 1.5;
   letter-spacing: 0;
   font-weight: 400;
   color: var(--ink);

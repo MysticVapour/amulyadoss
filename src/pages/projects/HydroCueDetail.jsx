@@ -109,7 +109,7 @@ export default function HydroCueDetail({ project }) {
         </div>
       </section>
 
-      <section className="hc__intro hc__container">
+      <section className="hc__intro hc__container" id="overview">
         <h1 className="hc__title">HydroCue</h1>
         <span className="hc__title-rule" />
         <p className="hc__tagline">sweat-responsive hydration patch</p>
@@ -145,6 +145,8 @@ export default function HydroCueDetail({ project }) {
         </div>
       </section>
 
+      <section className="hc__band" aria-hidden="true" />
+
       <section className="hc__section hc__container">
         <h2 className="hc__h2">
           You don’t feel <em>dehydration</em> until it’s too{' '}
@@ -153,22 +155,11 @@ export default function HydroCueDetail({ project }) {
         <p className="hc__sub">
           Dehydration = Loss of water + electrolytes (not just thirst)
         </p>
-        <div className="hc__problem">
-          {[
-            { label: 'Sweating' },
-            { label: 'Salt Loss', sub: '(Sodium and Chloride)' },
-            { label: 'No Immediate Feedback' },
-            { label: 'Thirst', sub: '(Too Late)' },
-          ].map((item) => (
-            <div key={item.label} className="hc__problem-cell">
-              <div className="hc__problem-dot" />
-              <div className="hc__problem-label">{item.label}</div>
-              {item.sub ? (
-                <div className="hc__problem-sub">{item.sub}</div>
-              ) : null}
-            </div>
-          ))}
-        </div>
+        <img
+          className="hc__problem-img"
+          src={enc('SweatingSaltLoss.png')}
+          alt="Sweating, Salt Loss, No Immediate Feedback, Thirst"
+        />
         <div className="hc__bullets">
           <p>
             <span className="hc__dot" /> Thirst is a delayed signal — by the
@@ -187,6 +178,13 @@ export default function HydroCueDetail({ project }) {
           Existing patch-based systems that translate invisible conditions
           into visible cues.
         </p>
+        <div className="hc__inspo">
+          <img className="hc__inspo-tall" src={enc('image.png')} alt="" />
+          <img className="hc__inspo-cell" src={enc('image copy.png')} alt="" />
+          <img className="hc__inspo-cell" src={enc('image copy 2.png')} alt="" />
+          <img className="hc__inspo-cell" src={enc('image copy 3.png')} alt="" />
+          <img className="hc__inspo-cell" src={enc('image copy 4.png')} alt="" />
+        </div>
       </section>
 
       <section className="hc__section hc__container">
@@ -194,9 +192,9 @@ export default function HydroCueDetail({ project }) {
           Market <em>Research</em>
         </h2>
         <div className="hc__two-col">
-          <article className="hc__card">
+          <article className="hc__card hc__card--row">
             <img
-              className="hc__card-img"
+              className="hc__card-img hc__card-img--side"
               src={enc('Market Research1.avif')}
               alt="Gx Sweat Patch"
             />
@@ -245,7 +243,7 @@ export default function HydroCueDetail({ project }) {
         <div className="hc__two-col">
           <article className="hc__card">
             <img
-              className="hc__card-img"
+              className="hc__card-img hc__card-img--user"
               src={enc('User Research1.jpg')}
               alt="Everyday Gym Users"
             />
@@ -262,7 +260,7 @@ export default function HydroCueDetail({ project }) {
           </article>
           <article className="hc__card">
             <img
-              className="hc__card-img"
+              className="hc__card-img hc__card-img--user"
               src={enc('User Research2.jpg')}
               alt="Outdoor Commuters"
             />
@@ -295,11 +293,6 @@ export default function HydroCueDetail({ project }) {
       </section>
 
       <section className="hc__section hc__container hc__ideation">
-        <img
-          className="hc__ideation-img"
-          src={enc('Ideation Sketches.jpg')}
-          alt="Ideation sketches"
-        />
         <div className="hc__ideation-text">
           <h2 className="hc__h2 hc__h2--left">Ideation</h2>
           <p>
@@ -307,6 +300,11 @@ export default function HydroCueDetail({ project }) {
             simple system.
           </p>
         </div>
+        <img
+          className="hc__ideation-img"
+          src={enc('Ideation Sketches.jpg')}
+          alt="Ideation sketches"
+        />
       </section>
 
       <section className="hc__section hc__container hc__form">
@@ -413,21 +411,7 @@ export default function HydroCueDetail({ project }) {
           How it <em>works</em>
         </h2>
         <div className="hc__steps">
-          {STEPS.map((s) => (
-            <article key={s.title} className="hc__step">
-              <div className="hc__step-img">
-                <img src={enc(s.img)} alt={s.title} />
-              </div>
-              <h3>{s.title}</h3>
-              <p>{s.body}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="hc__section hc__container">
-        <div className="hc__steps">
-          {ACTIVATION.map((s) => (
+          {[...STEPS, ...ACTIVATION].map((s) => (
             <article key={s.title} className="hc__step">
               <div className="hc__step-img">
                 <img src={enc(s.img)} alt={s.title} />
@@ -473,10 +457,16 @@ export default function HydroCueDetail({ project }) {
         <img src={enc('LAst slide.png')} alt="HydroCue final shot" />
       </section>
 
-      <section className="hc__section hc__container hc__nextrow">
+      <section className="hc__nextup">
         <span className="hc__nextlabel">next up</span>
         <Link className="hc__nextlink" to={`/works/${next.slug}`}>
-          {next.title} &rarr;
+          {next.title.toUpperCase()}
+        </Link>
+        <div className="hc__nextrule" aria-hidden="true">
+          <span className="hc__nextrule-dot" />
+        </div>
+        <Link className="hc__nextcta" to="/#works">
+          view all projects <span className="hc__nextcta-dot" />
         </Link>
       </section>
     </main>

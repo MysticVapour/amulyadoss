@@ -9,9 +9,9 @@ export default function Header() {
           amulya<span className="wordmark__bold">doss</span>
         </Link>
         <nav className="nav">
-          <Link to="/#works">works</Link>
-          <Link to="/#archives">archives</Link>
-          <Link to="/#about">about</Link>
+          <Link to="/works">works</Link>
+          <Link to="/archives">archives</Link>
+          <Link to="/about">about</Link>
         </nav>
       </div>
     </header>

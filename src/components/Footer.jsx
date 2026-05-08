@@ -23,7 +23,9 @@ export default function Footer() {
           </a>
           <a
             className="footer__link"
-            href="mailto:dossa887@newschool.edu"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=dossa887@newschool.edu"
+            target="_blank"
+            rel="noreferrer"
             aria-label="Email"
           >
             <svg
