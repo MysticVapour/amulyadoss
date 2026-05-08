@@ -104,7 +104,7 @@ export default function BedtimeBettyDetail({ project }) {
   const next = PROJECTS[(idx + 1) % PROJECTS.length]
 
   return (
-    <main className="hc bb" style={{ '--hc-blue': '#5B7BB8' }}>
+    <main className="hc bb" style={{ '--hc-blue': '#6a8ac3' }}>
       <section className="hc__hero">
         <div className="hc__hero-image">
           <img

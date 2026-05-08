@@ -28,7 +28,7 @@ export default function InBetweenDetail({ project }) {
         {
           src: 'Copy of IMG_7896.jpg',
           layout: 'wide',
-          objectPosition: 'center 70%',
+          objectPosition: 'center 88%',
         },
       ]}
     />

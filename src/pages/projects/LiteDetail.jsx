@@ -81,7 +81,7 @@ export default function LiteDetail({
         <div className="hc__nextrule" aria-hidden="true">
           <span className="hc__nextrule-dot" />
         </div>
-        <Link className="hc__nextcta" to="/works">
+        <Link className="hc__nextcta" to="/#works">
           view all projects <span className="hc__nextcta-dot" />
         </Link>
       </section>

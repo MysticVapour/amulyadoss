@@ -2,6 +2,11 @@
   --bb-navy: #1B3A6F;
 }
 
+/* Brand band gradient — match heading color (#6a8ac3) */
+.bb .hc__band {
+  background: linear-gradient(180deg, #6a8ac3 0%, #d2dbeb 100%);
+}
+
 /* Final image credit overlay */
 .bb .hc__final {
   position: relative;

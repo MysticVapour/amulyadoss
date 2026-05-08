@@ -4,7 +4,7 @@ export const PROJECTS = [
     number: '01',
     title: 'Bedtime Betty',
     bio: "Turns a child's day into calming, personalized bedtime stories",
-    hoverColor: '#FCE4E4',
+    hoverColor: '#DAE2EE',
     image: '/projects/bedtime-betty.png',
     objectPosition: '83% center',
   },
@@ -22,7 +22,7 @@ export const PROJECTS = [
     number: '03',
     title: 'Slow Return',
     bio: 'A sleep collection that gently transitions you from stress to rest',
-    hoverColor: '#EFEFEF',
+    hoverColor: '#CFE0E7',
     image: '/projects/slow-return.png',
   },
   {

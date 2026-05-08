@@ -100,7 +100,7 @@ export default function SlowReturnDetail({ project }) {
   const next = PROJECTS[(idx + 1) % PROJECTS.length]
 
   return (
-    <main className="hc sr" style={{ '--hc-blue': '#1E6E83' }}>
+    <main className="hc sr" style={{ '--hc-blue': '#03698d' }}>
       <section className="hc__hero">
         <div className="hc__hero-image">
           <img

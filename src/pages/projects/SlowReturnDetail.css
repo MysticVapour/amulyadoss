@@ -3,6 +3,11 @@
   --sr-card: #ffffff;
 }
 
+/* Brand band gradient — match heading color (#03698d) */
+.sr .hc__band {
+  background: linear-gradient(180deg, #03698d 0%, #b8d4df 100%);
+}
+
 /* About nendo — 3 cards in a row */
 .sr__about-row {
   display: grid;
